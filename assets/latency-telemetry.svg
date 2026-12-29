@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="1200" height="284" fill="none">
+  <defs>
+    <linearGradient id="barEm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="barCy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="barRd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#fb7185" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="284" rx="16" fill="#070a10" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" />
+  <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#34d399">
+    01 // MEASURED PRODUCTION &amp; LOAD-TEST TELEMETRY
+  </text>
+  <text x="1168" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">
+    ANONYMIZED · LOG-VERIFIED
+  </text>
+  <line x1="0" y1="50" x2="1200" y2="50" stroke="rgba(255,255,255,0.07)" />
+
+  <!-- Panel A: Joint JMeter Percentiles -->
+  <g transform="translate(28, 68)">
+    <rect width="368" height="190" rx="10" fill="#0c111b" stroke="rgba(255,255,255,0.08)" />
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#94a3b8">JOINT 5-MIN JMETER · 50M+ ROWS/TBL</text>
+    <text x="20" y="54" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="700" fill="#34d399">1,493.67 TPS</text>
+    <text x="215" y="53" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#cbd5e1">0.00% err · 476k req</text>
+
+    <!-- Percentile Bars -->
+    <text x="20" y="88" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#94a3b8">P50</text>
+    <rect x="60" y="77" width="224" height="12" rx="6" fill="rgba(255,255,255,0.06)" />
+    <rect x="60" y="77" width="66" height="12" rx="6" fill="url(#barEm)" />
+    <text x="348" y="88" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">7 ms</text>
+
+    <text x="20" y="114" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#94a3b8">P90</text>
+    <rect x="60" y="103" width="224" height="12" rx="6" fill="rgba(255,255,255,0.06)" />
+    <rect x="60" y="103" width="88" height="12" rx="6" fill="url(#barEm)" />
+    <text x="348" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">9 ms</text>
+
+    <text x="20" y="140" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#94a3b8">P95</text>
+    <rect x="60" y="129" width="224" height="12" rx="6" fill="rgba(255,255,255,0.06)" />
+    <rect x="60" y="129" width="112" height="12" rx="6" fill="url(#barCy)" />
+    <text x="348" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#38bdf8">11 ms</text>
+
+    <text x="20" y="166" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#94a3b8">P99</text>
+    <rect x="60" y="155" width="224" height="12" rx="6" fill="rgba(255,255,255,0.06)" />
+    <rect x="60" y="155" width="190" height="12" rx="6" fill="url(#barCy)" />
+    <text x="348" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#38bdf8">19 ms</text>
+  </g>
+
+  <!-- Panel B: Live Prod Ops Improvement -->
+  <g transform="translate(416, 68)">
+    <rect width="368" height="190" rx="10" fill="#0c111b" stroke="rgba(255,255,255,0.08)" />
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#94a3b8">LIVE PROD OPS · 100% HTTP 200 (39k+)</text>
+    <text x="20" y="54" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="700" fill="#38bdf8">P90 −23.8%</text>
+    <text x="215" y="53" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#cbd5e1">P95 −19.4% · P99 −5.3%</text>
+
+    <!-- Before/After P90 -->
+    <text x="20" y="88" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#94a3b8">P90</text>
+    <rect x="60" y="76" width="180" height="9" rx="4.5" fill="url(#barRd)" fill-opacity="0.75" />
+    <text x="348" y="85" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#fda4af">84 ms</text>
+    <rect x="60" y="89" width="137" height="9" rx="4.5" fill="url(#barEm)" />
+    <text x="348" y="98" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#6ee7b7">64 ms</text>
+
+    <!-- Share <=50ms -->
+    <text x="20" y="128" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#94a3b8">≤50ms</text>
+    <rect x="68" y="116" width="118" height="9" rx="4.5" fill="rgba(148,163,184,0.4)" />
+    <text x="348" y="125" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#cbd5e1">54.9%</text>
+    <rect x="68" y="129" width="157" height="9" rx="4.5" fill="url(#barEm)" />
+    <text x="348" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#6ee7b7">72.8%</text>
+
+    <line x1="20" y1="154" x2="348" y2="154" stroke="rgba(255,255,255,0.06)" />
+    <text x="20" y="174" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#94a3b8">
+      1-hr soak: <tspan fill="#f8fafc">352,577 req</tspan> · <tspan fill="#6ee7b7">P95 24.3 ms · 0 5xx</tspan>
+    </text>
+  </g>
+
+  <!-- Panel C: Order-of-Magnitude Query Speedups -->
+  <g transform="translate(804, 68)">
+    <rect width="368" height="190" rx="10" fill="#0c111b" stroke="rgba(255,255,255,0.08)" />
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#94a3b8">ORACLE EXECUTION-PLAN BREAKTHROUGHS</text>
+
+    <rect x="20" y="46" width="328" height="58" rx="8" fill="#101826" stroke="rgba(52,211,153,0.3)" />
+    <text x="36" y="70" font-family="ui-monospace, SFMono-Regular, monospace" font-size="17" font-weight="700" fill="#f8fafc">
+      443 s  <tspan fill="#34d399">→  10 ms</tspan>
+    </text>
+    <text x="36" y="90" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#94a3b8">
+      MultiValue index · eliminated full table scan
+    </text>
+    <text x="332" y="70" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600" fill="#34d399">44,300×</text>
+
+    <rect x="20" y="116" width="328" height="58" rx="8" fill="#101826" stroke="rgba(56,189,248,0.3)" />
+    <text x="36" y="140" font-family="ui-monospace, SFMono-Regular, monospace" font-size="17" font-weight="700" fill="#f8fafc">
+      609.2 s  <tspan fill="#38bdf8">→  0.002 s</tspan>
+    </text>
+    <text x="36" y="160" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" fill="#94a3b8">
+      Post-truncate partition count (~168.4M cleared)
+    </text>
+    <text x="332" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600" fill="#38bdf8">0.002s</text>
+  </g>
+</svg>

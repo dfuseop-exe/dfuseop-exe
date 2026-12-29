@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" fill="none">
+  <rect width="1200" height="112" rx="14" fill="#05070b" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" />
+  <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748b">
+    $ <tspan fill="#e2e8f0">status --engineer "Sushant Shinde" --open-to "SDE-2 / Backend"</tspan>
+  </text>
+  <circle cx="42" cy="74" r="4.5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="58" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#34d399">
+    AVAILABLE · PUNE, IN (IST)
+  </text>
+
+  <!-- Verification Seals -->
+  <g transform="translate(566, 58)">
+    <rect x="0" y="0" width="164" height="30" rx="6" fill="#0c111b" stroke="rgba(52,211,153,0.32)" />
+    <text x="82" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#6ee7b7">145/145 Tests Passing</text>
+
+    <rect x="176" y="0" width="150" height="30" rx="6" fill="#0c111b" stroke="rgba(56,189,248,0.3)" />
+    <text x="251" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#7dd3fc">0 Checkstyle Issues</text>
+
+    <rect x="338" y="0" width="132" height="30" rx="6" fill="#0c111b" stroke="rgba(251,191,36,0.32)" />
+    <text x="404" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#fcd34d">LeetCode Top 1%</text>
+
+    <rect x="482" y="0" width="118" height="30" rx="6" fill="#0c111b" stroke="rgba(255,255,255,0.14)" />
+    <text x="541" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" fill="#cbd5e1">GFG Rank 2</text>
+  </g>
+</svg>

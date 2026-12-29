@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" fill="none">
+  <rect width="1200" height="226" rx="16" fill="#070a10" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" />
+  <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#a78bfa">
+    03 // PRODUCTION STACK BLUEPRINT
+  </text>
+  <text x="1168" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">
+    LAYERED ARCHITECTURE
+  </text>
+  <line x1="0" y1="50" x2="1200" y2="50" stroke="rgba(255,255,255,0.07)" />
+
+  <!-- Subtle pulse beam behind columns -->
+  <line x1="60" y1="130" x2="1140" y2="130" stroke="rgba(52,211,153,0.16)" stroke-width="1.5" stroke-dasharray="6 6" />
+  <circle cy="130" r="3.5" fill="#34d399">
+    <animate attributeName="cx" values="60;1140" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Layer 1: Runtime -->
+  <g transform="translate(28, 68)">
+    <rect width="268" height="134" rx="10" fill="#0c111b" stroke="rgba(52,211,153,0.34)" />
+    <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#34d399">01 · RUNTIME &amp; CORE</text>
+    <text x="18" y="52" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">Java 17 (Corretto)</text>
+    <text x="18" y="74" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">Spring Boot · Spring JDBC</text>
+    <text x="18" y="96" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">CompletableFuture · AOP</text>
+    <text x="18" y="118" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#94a3b8">LMAX Disruptor · Jackson</text>
+  </g>
+
+  <!-- Layer 2: Data -->
+  <g transform="translate(320, 68)">
+    <rect width="268" height="134" rx="10" fill="#0c111b" stroke="rgba(56,189,248,0.34)" />
+    <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#38bdf8">02 · DATA &amp; STORAGE</text>
+    <text x="18" y="52" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">Oracle DB (JSON/OSON)</text>
+    <text x="18" y="74" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">Aerospike (AQL · Exp)</text>
+    <text x="18" y="96" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">PL/SQL · Partitioned Tables</text>
+    <text x="18" y="118" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#94a3b8">PostgreSQL · MySQL</text>
+  </g>
+
+  <!-- Layer 3: Streaming -->
+  <g transform="translate(612, 68)">
+    <rect width="268" height="134" rx="10" fill="#0c111b" stroke="rgba(167,139,250,0.34)" />
+    <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#a78bfa">03 · EVENT MESH</text>
+    <text x="18" y="52" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">Apache Kafka CDC</text>
+    <text x="18" y="74" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">Solace PubSub+</text>
+    <text x="18" y="96" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">Azure Service Bus</text>
+    <text x="18" y="118" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#94a3b8">Spring Retry · Backoff</text>
+  </g>
+
+  <!-- Layer 4: Platform & Quality -->
+  <g transform="translate(904, 68)">
+    <rect width="268" height="134" rx="10" fill="#0c111b" stroke="rgba(251,191,36,0.32)" />
+    <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#fbbf24">04 · CLOUD &amp; QUALITY</text>
+    <text x="18" y="52" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">OpenShift (OCP) · Helm</text>
+    <text x="18" y="74" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">Kubernetes · Docker</text>
+    <text x="18" y="96" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#cbd5e1">Jenkins CI · Maven · Git</text>
+    <text x="18" y="118" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#94a3b8">JUnit · MockMvc · JMeter</text>
+  </g>
+</svg>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" fill="none">
+  <defs>
+    <radialGradient id="hg1" cx="10%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#05070b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hg2" cx="92%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#05070b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.3" />
+    </linearGradient>
+    <pattern id="hgrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Window -->
+  <rect width="1200" height="356" rx="16" fill="#05070b" />
+  <rect width="1200" height="356" rx="16" fill="url(#hgrid)" />
+  <rect width="1200" height="356" rx="16" fill="url(#hg1)" />
+  <rect width="1200" height="356" rx="16" fill="url(#hg2)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="354.5" rx="15.25" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" />
+  <rect x="0" y="0" width="1200" height="3" fill="url(#beam)" />
+
+  <!-- Top Terminal Chrome -->
+  <line x1="0" y1="42" x2="1200" y2="42" stroke="rgba(255,255,255,0.075)" />
+  <circle cx="24" cy="21" r="4.5" fill="#fb7185" fill-opacity="0.8" />
+  <circle cx="40" cy="21" r="4.5" fill="#fbbf24" fill-opacity="0.8" />
+  <circle cx="56" cy="21" r="4.5" fill="#34d399" fill-opacity="0.8" />
+  <text x="80" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">
+    sushant@airtel-platform — java17 — control-plane
+  </text>
+  <rect x="1032" y="10" width="144" height="22" rx="11" fill="rgba(16,185,129,0.12)" stroke="rgba(52,211,153,0.38)" />
+  <circle cx="1048" cy="21" r="3.5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="1060" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#6ee7b7">
+    OPEN TO SDE-2
+  </text>
+
+  <!-- Left Pane: Identity + Terminal Readout -->
+  <text x="44" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.8" fill="#34d399">
+    JAVA BACKEND · DISTRIBUTED SYSTEMS
+  </text>
+  <text x="44" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.3" fill="#f8fafc">
+    Sushant Shinde
+  </text>
+  <text x="44" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="17" fill="#cbd5e1">
+    Building high-scale telecom backends at <tspan fill="#38bdf8" font-weight="600">Airtel</tspan> (via Softenger) · 3+ yrs
+  </text>
+
+  <!-- Monospace JSON Spec Card -->
+  <rect x="44" y="198" width="590" height="128" rx="10" fill="rgba(10,14,22,0.85)" stroke="rgba(255,255,255,0.09)" />
+  <text x="64" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#64748b">
+    $ <tspan fill="#e2e8f0">curl -s https://sushantshinde.tech/profile.json</tspan>
+    <tspan fill="#34d399">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" /> █
+    </tspan>
+  </text>
+  <text x="64" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">
+    { <tspan fill="#93c5fd">"role"</tspan>: <tspan fill="#6ee7b7">"Java 17 &amp; Spring Boot Backend Engineer"</tspan>,
+  </text>
+  <text x="64" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">
+      <tspan fill="#93c5fd">"focus"</tspan>: [<tspan fill="#6ee7b7">"Oracle"</tspan>, <tspan fill="#6ee7b7">"Aerospike"</tspan>, <tspan fill="#6ee7b7">"Kafka CDC"</tspan>, <tspan fill="#6ee7b7">"OpenShift"</tspan>],
+  </text>
+  <text x="64" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">
+      <tspan fill="#93c5fd">"peak_bench"</tspan>: <tspan fill="#fcd34d">"1,493.67 TPS · P95 11ms · 0% err"</tspan>,
+  </text>
+  <text x="64" y="315" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">
+      <tspan fill="#93c5fd">"dsa"</tspan>: <tspan fill="#6ee7b7">"LeetCode Top 1% (600+) · GFG Rank 2"</tspan> }
+  </text>
+
+  <!-- Right Pane: Live Animated Service Topology -->
+  <rect x="668" y="68" width="488" height="258" rx="12" fill="rgba(10,14,22,0.82)" stroke="rgba(255,255,255,0.09)" />
+  <text x="690" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#94a3b8">
+    ILLUSTRATIVE REQUEST &amp; EVENT FLOW
+  </text>
+  <line x1="668" y1="110" x2="1156" y2="110" stroke="rgba(255,255,255,0.06)" />
+
+  <!-- Wires -->
+  <path d="M 784 166 L 832 166" stroke="rgba(255,255,255,0.22)" stroke-width="1.6" />
+  <path d="M 946 154 L 1006 142" stroke="rgba(52,211,153,0.48)" stroke-width="1.6" />
+  <path d="M 946 178 L 1006 196" stroke="rgba(56,189,248,0.48)" stroke-width="1.6" />
+  <path d="M 889 198 L 889 246" stroke="rgba(129,140,248,0.52)" stroke-width="1.6" stroke-dasharray="5 3" />
+  <path d="M 946 272 L 1006 272" stroke="rgba(251,113,133,0.55)" stroke-width="1.5" stroke-dasharray="4 3" />
+
+  <!-- Moving Packets -->
+  <circle r="3.5" fill="#e2e8f0">
+    <animateMotion dur="1.7s" repeatCount="indefinite" path="M 784 166 L 832 166" />
+  </circle>
+  <circle r="3.5" fill="#34d399">
+    <animateMotion dur="1.9s" begin="0.2s" repeatCount="indefinite" path="M 946 154 L 1006 142" />
+  </circle>
+  <circle r="3.5" fill="#38bdf8">
+    <animateMotion dur="2.1s" begin="0.6s" repeatCount="indefinite" path="M 946 178 L 1006 196" />
+  </circle>
+  <circle r="3.4" fill="#a78bfa">
+    <animateMotion dur="2.3s" begin="0.9s" repeatCount="indefinite" path="M 889 198 L 889 246" />
+  </circle>
+  <circle r="3.2" fill="#fb7185">
+    <animateMotion dur="3.1s" begin="1.4s" repeatCount="indefinite" path="M 946 272 L 1006 272" />
+  </circle>
+
+  <!-- Nodes -->
+  <rect x="692" y="138" width="92" height="56" rx="8" fill="#111827" stroke="rgba(255,255,255,0.16)" />
+  <text x="738" y="163" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600" fill="#f8fafc">Gateway</text>
+  <text x="738" y="180" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#94a3b8">REST · Auth</text>
+
+  <rect x="832" y="134" width="114" height="64" rx="9" fill="rgba(16,185,129,0.14)" stroke="rgba(52,211,153,0.5)" stroke-width="1.4" />
+  <text x="889" y="161" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700" fill="#34d399">Spring Boot</text>
+  <text x="889" y="179" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#d1fae5">Java 17 · API</text>
+
+  <rect x="1006" y="122" width="126" height="44" rx="8" fill="#111827" stroke="rgba(52,211,153,0.4)" />
+  <text x="1069" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">Aerospike</text>
+  <text x="1069" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#6ee7b7">Live state · Dual-bin</text>
+
+  <rect x="1006" y="178" width="126" height="44" rx="8" fill="#111827" stroke="rgba(56,189,248,0.42)" />
+  <text x="1069" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">Oracle DB</text>
+  <text x="1069" y="213" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#7dd3fc">JSON · MultiValue idx</text>
+
+  <rect x="832" y="246" width="114" height="52" rx="8" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.45)" />
+  <text x="889" y="269" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#7dd3fc">Kafka CDC</text>
+  <text x="889" y="286" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#cbd5e1">Batch · Manual ACK</text>
+
+  <rect x="1006" y="246" width="126" height="52" rx="8" fill="rgba(251,113,133,0.12)" stroke="rgba(251,113,133,0.45)" />
+  <text x="1069" y="269" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#fda4af">DLQ Guard</text>
+  <text x="1069" y="286" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#fecdd3">Confirmed isolation</text>
+
+  <text x="692" y="274" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#64748b">generic model ·</text>
+  <text x="692" y="288" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" fill="#64748b">no internal IDs</text>
+</svg>
