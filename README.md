@@ -12,7 +12,7 @@
 
 ---
 
-I build backend systems in **Java** that stay boring and predictable when traffic isn't. Currently working at **Airtel** (via Softenger), spending most of my time thinking about database internals, safe migrations, concurrency, and failure paths.
+I build backend systems in **Java** that stay boring and predictable when traffic isn't. Currently working at **Airtel**, spending most of my time thinking about database internals, safe migrations, concurrency, and failure paths.
 
 ```java
 // How I think about shipping backend code
