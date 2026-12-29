@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <radialGradient id="glow1" cx="12%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#090a0c" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="92%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#090a0c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.2" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="16" fill="#090a0c" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow1)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow2)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" />
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)" />
+
+  <!-- Prompt Mark -->
+  <rect x="64" y="64" width="42" height="42" rx="9" fill="#141820" stroke="rgba(52,211,153,0.45)" stroke-width="1.5" />
+  <path d="M77 78L85 85L77 92" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="88" y1="92" x2="96" y2="92" stroke="#f5f6f8" stroke-width="2.6" stroke-linecap="round" />
+
+  <!-- Eyebrow -->
+  <text x="122" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2" fill="#34d399">
+    SUSHANT.SHINDE_
+  </text>
+  <text x="122" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">
+    PUNE, INDIA  ·  JAVA 17  ·  SPRING BOOT  ·  DISTRIBUTED SYSTEMS
+  </text>
+
+  <!-- Main Title -->
+  <text x="64" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#f5f6f8">
+    Sushant Shinde
+  </text>
+  <text x="64" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">
+    I build high-scale Java backends, tuned Oracle &amp; Aerospike stores, and Kafka CDC pipelines.
+  </text>
+
+  <!-- 4 Verified KPI Pills -->
+  <g transform="translate(64, 238)">
+    <rect x="0" y="0" width="236" height="44" rx="8" fill="#10141c" stroke="rgba(52,211,153,0.35)" />
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#34d399">1,493.67 TPS</text>
+    <text x="16" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#b6c0ce">P95 11 ms · 0.00% errors</text>
+
+    <rect x="252" y="0" width="236" height="44" rx="8" fill="#10141c" stroke="rgba(56,189,248,0.32)" />
+    <text x="268" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#38bdf8">167.97M Purged</text>
+    <text x="268" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#b6c0ce">99.74–99.91% reconciled</text>
+
+    <rect x="504" y="0" width="236" height="44" rx="8" fill="#10141c" stroke="rgba(255,255,255,0.14)" />
+    <text x="520" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#f5f6f8">443 s → 10 ms</text>
+    <text x="520" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#b6c0ce">Oracle MultiValue index</text>
+
+    <rect x="756" y="0" width="236" height="44" rx="8" fill="#10141c" stroke="rgba(255,255,255,0.14)" />
+    <text x="772" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#fbbf24">600+ LeetCode</text>
+    <text x="772" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#b6c0ce">Top 1% global · GFG Rank 2</text>
+  </g>
+</svg>
