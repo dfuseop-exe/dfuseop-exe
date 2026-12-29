@@ -1,146 +1,80 @@
-<img align="center" src="https://raw.githubusercontent.com/dfuseop-exe/dfuseop-exe/main/Banner.jpeg"/>
-
-<h1 align="center">Hi 👋, I'm Sushant Shinde</h1>
-
-<h3 align="center">💻 Full Stack Developer | Java ☕ Spring Boot 🧠 MERN 🚀 | Microservices & Cloud Enthusiast</h3>
-
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=SushantShinde7&label=Profile%20views&color=0e75b6&style=flat" alt="SushantShinde7" /> 
-</p>
-
----
-
-- 🔭 Currently working as a **Software Engineer at Tech Mahindra (Manulife Japan Project)**  
-- 💡 Expertise in **Java | Spring Boot | Microservices | React | MERN Stack | Azure Service Bus**  
-- 🌱 Currently exploring **System Design, AWS, Kubernetes, and Advanced DSA**  
-- ⚙️ Passionate about **scalable backend systems**, **end-to-end product development**, and **DSA**  
-- 📫 Reach me at **sushant.165.shinde@gmail.com**  
-- 🌐 Portfolio: [sushantshinde.tech](https://sushantshinde.tech)  
-- 📄 Resume: [View PDF](https://sushantshinde.tech/static/media/Sushant-Resume.0c7e4dbe.pdf)
-
----
-
-<h2 align="left">🚀 Featured Projects</h2>
-
-### 🧠 CODETUBE - Ed-Tech Platform (MERN Stack)
-**May 2023 - Present**
-
-- Developed a **dynamic Ed-Tech platform** for instructors & learners.  
-- Implemented **JWT-based authentication**, **OTP login**, and **password reset via email**.  
-- Integrated **Razorpay** for payments and **Cloudinary** for media management.  
-- Responsive UI with **Material UI** & **TailwindCSS**; secure backend using **Bcrypt** & **MVC**.  
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Razorpay, Cloudinary, JWT, Bcrypt, MUI, TailwindCSS  
-
----
-
-### 🚗 RIDE NOW - Ride Booking Application (Spring Boot)
-**Jan 2024 - Feb 2024**
-
-- Built **backend system** using **Spring Boot** and **REST APIs**.  
-- Added **JWT + Refresh Token authentication**, **geo-spatial tracking**, and **dynamic fare system**.  
-- Designed **intelligent driver allocation** and **in-app wallet system**.  
-- Ensured code quality using **SOLID principles**, **unit testing**, and **exception handling**.  
-
-**Tech Stack:** Java, Spring Boot, MySQL, JWT, Hibernate, Maven, REST APIs  
-
----
-
-### 🧳 Travel Guidebook (React.js)
-**Sep 2022**
-
-- Travel app for hotel & attraction discovery using **Travel Advisor API**.  
-- Integrated **OpenWeather** and **Google Maps API** for real-time data.  
-- Implemented **location-based filtering** and **interactive UI**.  
-
-**Tech Stack:** React.js, Material UI, Travel Advisor API, Google Maps API  
-
----
-
-<h2 align="left">💻 Technical Skills</h2>
-
-**Languages:** Java, JavaScript, C++, C  
-**Frontend:** React.js, HTML, CSS, TailwindCSS, Material UI, Redux  
-**Backend:** Spring Boot, Node.js, Express.js, Microservices, REST APIs, MVC Architecture  
-**Messaging & Resilience:** Azure Service Bus, RabbitMQ, Kafka, Resilience4j  
-**Databases:** MongoDB, MySQL, PostgreSQL, Redis, Hibernate JPA  
-**DevOps & Cloud:** Docker, Kubernetes, Jenkins, AWS, Azure, CI/CD Pipelines  
-**Version Control:** Git, GitHub, GitFlow  
-**Problem Solving:** LeetCode (3⭐, 550+ solved), GFG (Rank 2, 300+ solved), Striver A2Z DSA Sheet  
-**Design & Tools:** Postman, Figma, Swagger, IntelliJ IDEA, VS Code, Eclipse  
-
----
-
-<h3 align="left">📫 Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/ig_dfuse" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ig_dfuse" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/sushantshinde7/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="linkedin" height="30" width="40"/></a>
-<a href="https://x.com/Sushant165_" target="blank"><img align="center" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/x.svg" alt="X" height="30" width="40"/></a>
-</p>
-
----
-
-<h3 align="left">🧰 Languages & Tools:</h3>
-
-<p align="left">
-
-<!-- Languages -->
-<a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/></a>
-<a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/></a>
-<a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/></a>
-
-<!-- Frontend -->
-<a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://redux.js.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="40" height="40"/></a>
-<a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" width="40" height="40"/></a>
-<a href="https://mui.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40"/></a>
-
-<!-- Backend -->
-<a href="https://spring.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://expressjs.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40"/></a>
-
-<!-- Databases -->
-<a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://www.postgresql.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://redis.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="40" height="40"/></a>
-
-<!-- DevOps & Cloud -->
-<a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40"/></a>
-<a href="https://kubernetes.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" width="40" height="40"/></a>
-<a href="https://aws.amazon.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://azure.microsoft.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40" height="40"/></a>
-<a href="https://www.jenkins.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40" height="40"/></a>
-
-<!-- Tools -->
-<a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/></a>
-<a href="https://code.visualstudio.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="40" height="40"/></a>
-<a href="https://www.jetbrains.com/idea/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original-wordmark.svg" width="40" height="40"/></a>
-<a href="https://postman.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40"/></a>
-<a href="https://swagger.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" width="40" height="40"/></a>
-<a href="https://figma.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="40" height="40"/></a>
-
-</p>
-
----
-
-<h3 align="left">📊 GitHub Stats:</h3>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SushantShinde7&show_icons=true&theme=tokyonight" alt="Sushant's GitHub stats" />
+  <img src="./banner.svg" alt="Sushant Shinde — Java Backend Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SushantShinde7&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=SushantShinde7&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <a href="https://sushantshinde.tech"><img src="https://img.shields.io/badge/Portfolio-sushantshinde.tech-10b981?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sushantshinde-dev/"><img src="https://img.shields.io/badge/LinkedIn-sushantshinde--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Dfuse-exe/"><img src="https://img.shields.io/badge/LeetCode-Top%201%25%20(600+)-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/dfuse"><img src="https://img.shields.io/badge/GeeksforGeeks-Rank%202-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+  <a href="mailto:sushant.165.shinde@gmail.com"><img src="https://img.shields.io/badge/Email-sushant.165.shinde%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-⭐️ From [Sushant Shinde](https://github.com/SushantShinde7)
+### About Me
+
+Java Backend Engineer (**3+ years**) focused on **high-throughput microservices**, **Oracle & Aerospike internals**, **event-driven CDC pipelines**, and **production reliability**. Currently working on a high-scale telecom subscriber platform via **Softenger** (previously **Tech Mahindra**, enterprise insurance microservices).
+
+- Building **Java 17 & Spring Boot** APIs measured end-to-end with JMeter, soak runs, and live prod telemetry
+- Optimizing **Oracle** (JSON/OSON, MultiValue & GLOBAL partition indexes, bind variables, PL/SQL) and **Aerospike** (expressions, scans, dual-bin zero-breakage evolution)
+- Hardening **Apache Kafka CDC**, **Solace PubSub+**, and **Azure Service Bus** pipelines for fault isolation and safe retries
+- Consistent problem solver — **Top 1% on LeetCode (600+)** and **GeeksforGeeks Institute Rank 2 / 500+**
+- Open to **Backend / SDE-2 roles** on high-scale product engineering teams
+
+---
+
+### Selected Production Impact
+
+| Area | Measured Outcome | Context |
+| :--- | :--- | :--- |
+| **Profile & History APIs** | **`1,493.67 TPS` · `P95 11 ms` · `P99 19 ms`** | 5-min joint JMeter (`476,462` req, `0.00%` err, `50M+` rows/table, `99.98% < 100 ms`) |
+| **Prepaid Profile Audit API** | **`1,335.85 req/s` · `P95 24.3 ms` soak** | `352,577` req 1-hr soak (`0` 5xx, `0` pool timeouts); MultiValue index fix **`443 s → 10 ms`** |
+| **Product Audit Optimization** | **`P90 −23.8%` · `P95 −19.4%`** | Live prod ops (`84→64 ms` / `98→79 ms`); `≤50 ms` share **`54.9% → 72.8%`**, `100% HTTP 200` |
+| **NoSQL Account Cleanup** | **`167.97M` records deleted overnight** | Double-guarded reverse deletion; `99.74–99.91%` reconciled; count query **`609.2 s → 0.002 s`** |
+| **Quality & Test Discipline** | **`145/145` tests · `0` Checkstyle issues** | Multi-module Maven build across core audit services |
+| **Async Document Pipeline** | **`−40%` processing time · `~90%` fewer transients** | Event-driven generation on Azure Service Bus (`5,000+` docs/day) with exponential backoff |
+
+---
+
+### Core Stack
+
+**Languages:** `Java 17` · `SQL / PL-SQL` · `C++` · `JavaScript`  
+**Backend:** `Spring Boot` · `Spring Data Aerospike` · `Spring JDBC` · `Spring Retry` · `Spring AOP` · `Jackson` · `LMAX Disruptor` · `Maven`  
+**Databases:** `Oracle DB (JSON/OSON, Partitioning)` · `Aerospike (AQL, Expressions)` · `PostgreSQL` · `MySQL`  
+**Messaging:** `Apache Kafka (CDC)` · `Solace PubSub+` · `Azure Service Bus`  
+**Cloud & Quality:** `OpenShift (OCP)` · `Helm` · `Kubernetes` · `Docker` · `Jenkins` · `Checkstyle` · `JUnit / MockMvc` · `JMeter` · `Git`
+
+---
+
+### Selected Repositories
+
+| Repository | Stack | What it covers |
+| :--- | :--- | :--- |
+| **[Uber-App-Backend](https://github.com/dfuseop-exe/Uber-App-Backend)** | `Java` · `Spring Boot` · `MySQL` · `JWT` | Ride-booking backend with driver allocation, dynamic fare calculation, refresh-token auth & wallet flows |
+| **[Focus_Fitness_Application_Backend](https://github.com/dfuseop-exe/Focus_Fitness_Application_Backend)** | `Java` · `Spring Boot` | RESTful backend service architecture with clean layering and persistence |
+| **[docker-jenkin-integration](https://github.com/dfuseop-exe/docker-jenkin-integration)** | `Java` · `Docker` · `Jenkins` | Containerized CI/CD pipeline integration example |
+| **[DSABusted](https://github.com/dfuseop-exe/DSABusted)** | `C++` | Structured Data Structures & Algorithms practice (paired with 600+ LeetCode problems) |
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dfuseop-exe&show_icons=true&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=38bdf8&text_color=cbd5e1" alt="Sushant's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dfuseop-exe&layout=compact&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=cbd5e1" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dfuseop-exe&hide_border=true&background=0d1117&ring=34d399&fire=38bdf8&currStreakLabel=34d399&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dfuseop-exe&label=Profile+Views&color=10b981&style=flat-square" alt="Profile Views" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Note: Production metrics come from anonymized load tests, soak runs, and ops telemetry — no internal URLs, schemas, or client identifiers are published.</sub>
+</p>
